@@ -1,4 +1,3 @@
-# Modnotes
 this page will cover the principles of modnotes on Reddit, as well as the functionality that TRAW exposes to interact and manipulate these.
 
 ## About
