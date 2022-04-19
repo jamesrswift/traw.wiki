@@ -1,7 +1,7 @@
 This page will cover the principles of mod notes on Reddit, as well as the functionality that TRAW exposes to interact and manipulate these.
 
 ## About
-In 2022, and coinciding with the deprecation of Toolbox, Reddit announced its plans to support "Mod notes" natively. These are bits of information available only to moderators of a given subreddit, about users on that subreddit, that contain raw text and optionally a category. These notes are made accessible to third-parties through the Reddit API, and therefore by extension, TRAW.
+In 2022, Reddit announced its plans to support "Mod notes" natively. These are bits of information available only to moderators of a given subreddit, about users on that subreddit, that contain raw text and optionally a category. These notes are made accessible to third-parties through the Reddit API, and therefore by extension, TRAW.
 
 ## Getting a mod note about a user through TRAW
 To get a mod note about a user, two things must first be known: The user in question (or specifically, their unprefixed display name), and the subreddit on which the desired mod note resides (again, its unprefixed display name). Optionally, the search can be refined by label. Using this information, a call can be made to ```traw.getModnotes()```, which returns an object of type ```ModnoteResponse``` (see https://jamesxx.github.io/traw/classes/traw.html#getModnotes). Within this object is a property called ```mod_notes``` which is an array of returned mod notes (of type ```Modnote```, if one is being repetitious).
