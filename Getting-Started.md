@@ -10,7 +10,7 @@ npm install --save traw
 Simply, getting a TRAW instance is as simple as instantiating it through the constructor, with a valid requestor class. Here is an example below, taken directly from one of the TRAW unit tests:
 
 ```typescript
-import {traw, passwordGrantRequestor, userAgent} from '../../src'
+import {traw, passwordGrantRequestor, userAgent} from 'traw'
 import variables from "../../mochavariables.json"
 
 let instance : traw = new traw(new passwordGrantRequestor({
